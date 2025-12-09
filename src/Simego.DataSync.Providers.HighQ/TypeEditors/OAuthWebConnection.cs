@@ -6,8 +6,7 @@ namespace Simego.DataSync.Providers.HighQ.TypeEditors
     {
         public OAuthWebConnection()
         {
-            InitializeComponent();
-            UIFontHelper.SetFont(this);          
+            InitializeComponent();   
         }
     }
 }
